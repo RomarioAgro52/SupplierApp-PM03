@@ -53,3 +53,7 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\Tests\Run-SmokeTests.p
 - Версия 4 — корзина, поиск, управление заказами и новый дизайн; отдельный коммит в `main`.
 
 Предыдущие этапы сохранены в тегах. Для просмотра: `git switch --detach ИМЯ_ТЕГА`. Для возвращения: `git switch main`.
+
+## Учебная практика ПМ.03
+
+[Материалы и результаты проверки](docs/pm03/README.md).

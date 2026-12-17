@@ -1,0 +1,7 @@
+/local/
+/__pycache__/
+*.wav
+*.local
+.env
+.env.*
+!.env.example
